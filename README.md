@@ -1,5 +1,5 @@
 # Dymola on Apple Silicon
-Inspired by this repo https://github.com/YangyangFu/docker-dymola i cooked up a solution to run Dymola on Apple Silicon Macs using a Docker container, x86-Emulation and display forwarding with XQuartz. Those are necessary because there are no official MacOS or ARM builds of Dymola. 
+Inspired by this [repo](https://github.com/YangyangFu/docker-dymola) i cooked up a solution to run Dymola on Apple Silicon Macs using a Docker container, x86-Emulation and display forwarding with XQuartz. Those are necessary because there are no official MacOS or ARM builds of Dymola. 
 
 Performance is decent, tested on M4-MacBook running MacOS 26.2.
 
